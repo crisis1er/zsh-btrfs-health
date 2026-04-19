@@ -1,0 +1,16 @@
+# RELEASE — zsh-btrfs-health
+
+Version:  v1.0
+Date:     2026-04-19
+Platform: openSUSE Tumbleweed
+Shell:    zsh 5.9+
+Requires: Oh My Zsh, btrfs-progs, snapper
+
+---
+
+## What's in this release
+
+### v1.0 — Initial release (2026-04-19)
+- Extracted from zsh-manager as standalone plugin
+- `btrfs-health` — full health report: filesystem usage, device stats, scrub status, snapshot summary
+- `btrfs-snap-size` — disk space used by snapshots via btrfs qgroup (fallback: du)
